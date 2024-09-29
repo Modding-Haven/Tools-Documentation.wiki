@@ -41,4 +41,4 @@ If for some reason a value in Template Results doesn't make any sense `(like an 
 
 You can drag on these little dividers to make the template results rows wider, to see names that are cut off.
 
-<img src="https://github.com/Modding-Haven/Tools-Documentation/blob/main/images/010-Basics/010-basics-05.png" height = 500>
+<img src="https://github.com/Modding-Haven/Tools-Documentation/blob/main/images/010-Basics/010-basics-05.png" height = 400>
